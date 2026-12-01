@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-ota-review-check-hero-en-dark.webp">
-  <img src="docs/assets/dsh-ota-review-check-hero-en-light.webp" width="100%" alt="Imagen de dsh-ota-review-check: el título y dos líneas de valor a la izquierda; a la derecha, la fila 1 del registro dibujada como siete columnas — las celdas vacías de puntuación y de texto de la reseña quedan marcadas y producen el único aviso OT-001, mientras OT-006 aparece como una nota skipped discontinua porque el vocabulario de categorías viene vacío; las etiquetas repiten la ejecución real: warn 1, info 0, error 0, skipped 1">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-ota-review-check/main/docs/assets/dsh-ota-review-check-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ota-review-check/main/docs/assets/dsh-ota-review-check-hero-en-light.webp" width="100%" alt="Imagen de dsh-ota-review-check: el título y dos líneas de valor a la izquierda; a la derecha, la fila 1 del registro dibujada como siete columnas — las celdas vacías de puntuación y de texto de la reseña quedan marcadas y producen el único aviso OT-001, mientras OT-006 aparece como una nota skipped discontinua porque el vocabulario de categorías viene vacío; las etiquetas repiten la ejecución real: warn 1, info 0, error 0, skipped 1">
 </picture>
 
 # dsh-ota-review-check
@@ -43,11 +43,11 @@ dsh plugin --profile <name> add dsh-ota-review-check
 Solo enumera las diferencias que el propio material permite señalar, línea por línea; cada comprobación que no pudo ejecutarse se declara en `skipped` con su motivo. El paquete de reglas no inventa citas: cada hallazgo nombra la cláusula aplicada y advierte que su texto no se obtuvo en esta pasada.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-ota-review-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-ota-review-check-flow-v5-light.svg" width="100%" alt="Diagrama de estructura: el material (JSON/YAML) y el paquete de 7 reglas alimentan una sola fila del registro; solo se dibujan las nueve columnas que alguna regla lee y cada regla es una línea de cota sobre las celdas que lee (content|score, replyStatus→repliedAt, replier, checkIn≤repliedAt, checkIn≤replyDeadline), la unicidad de reviewNo entre filas va en una llave vertical y OT-006 se separa por una ruta discontinua porque values está vacío; las salidas son issues[] (ubicación fila/columna) y skipped[] (un motivo por regla)">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-ota-review-check/main/docs/assets/dsh-ota-review-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ota-review-check/main/docs/assets/dsh-ota-review-check-flow-v5-light.svg" width="100%" alt="Diagrama de estructura: el material (JSON/YAML) y el paquete de 7 reglas alimentan una sola fila del registro; solo se dibujan las nueve columnas que alguna regla lee y cada regla es una línea de cota sobre las celdas que lee (content|score, replyStatus→repliedAt, replier, checkIn≤repliedAt, checkIn≤replyDeadline), la unicidad de reviewNo entre filas va en una llave vertical y OT-006 se separa por una ruta discontinua porque values está vacío; las salidas son issues[] (ubicación fila/columna) y skipped[] (un motivo por regla)">
 </picture>
 
-![dsh-ota-review-check: ejecución real de terminal](docs/assets/dsh-ota-review-check-demo.gif)
+![dsh-ota-review-check: ejecución real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-ota-review-check/main/docs/assets/dsh-ota-review-check-demo.gif)
 
 *Repetición animada de una ejecución real registrada en este repositorio.*
 

@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-ota-review-check-hero-zh-dark.webp">
-  <img src="docs/assets/dsh-ota-review-check-hero-zh-light.webp" width="100%" alt="dsh-ota-review-check 配图：左侧是标题与两行价值句；右侧把台账第 1 行画成七栏——总分与点评内容两格空白被圈出，落成 OT-001 · warn 一条发现，OT-006 因分类词表出厂为空画成 skipped 虚线便签；底部统计为 warn 1 · info 0 · error 0 · skipped 1">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-ota-review-check/main/docs/assets/dsh-ota-review-check-hero-zh-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ota-review-check/main/docs/assets/dsh-ota-review-check-hero-zh-light.webp" width="100%" alt="dsh-ota-review-check 配图：左侧是标题与两行价值句；右侧把台账第 1 行画成七栏——总分与点评内容两格空白被圈出，落成 OT-001 · warn 一条发现，OT-006 因分类词表出厂为空画成 skipped 虚线便签；底部统计为 warn 1 · info 0 · error 0 · skipped 1">
 </picture>
 
 # dsh-ota-review-check
@@ -40,7 +40,7 @@ dsh plugin --profile <name> add dsh-ota-review-check
 
 ## 它是什么
 
-![dsh-ota-review-check 真实终端运行](docs/assets/dsh-ota-review-check-demo.gif)
+![dsh-ota-review-check 真实终端运行](https://raw.githubusercontent.com/PerryLink/dsh-ota-review-check/main/docs/assets/dsh-ota-review-check-demo.gif)
 
 *本仓库一次真实运行的动图回放。*
 
@@ -49,8 +49,8 @@ dsh plugin --profile <name> add dsh-ota-review-check
 它只列出材料内部能逐条指认的差异；无法执行的检查会逐项写进 `skipped` 并说明原因。规则库不伪造引文：每条发现都会写明所引条款，以及该条款原文本次未取得。
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-ota-review-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-ota-review-check-flow-v5-light.svg" width="100%" alt="结构图：材料（JSON/YAML）与 7 条规则的规则库汇入同一行台账；一行只画被规则读取的 9 栏，7 条规则各自用标注线指向它读的栏——content｜score、replyStatus→repliedAt、replier、checkIn≤repliedAt、checkIn≤replyDeadline，跨行的 reviewNo 唯一用纵向括线标出，OT-006 因 values 为空沿虚线脱离；两个出口是 issues[]（row/column 定位）与 skipped[]（逐项原因）">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-ota-review-check/main/docs/assets/dsh-ota-review-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ota-review-check/main/docs/assets/dsh-ota-review-check-flow-v5-light.svg" width="100%" alt="结构图：材料（JSON/YAML）与 7 条规则的规则库汇入同一行台账；一行只画被规则读取的 9 栏，7 条规则各自用标注线指向它读的栏——content｜score、replyStatus→repliedAt、replier、checkIn≤repliedAt、checkIn≤replyDeadline，跨行的 reviewNo 唯一用纵向括线标出，OT-006 因 values 为空沿虚线脱离；两个出口是 issues[]（row/column 定位）与 skipped[]（逐项原因）">
 </picture>
 
 ## 三步上手
