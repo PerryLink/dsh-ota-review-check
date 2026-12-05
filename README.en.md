@@ -7,13 +7,13 @@
 
 # dsh-ota-review-check
 
-Current version `0.2.15`.
+Current version `0.2.16`.
 
 **Check an online review-and-reply register line by line — which row, which column, what is missing.**
 
 A DeepSeek Harness checker for hotel and store operations and support: hand it one review-and-reply register (property header plus one row per review) and get back a list of differences you can point at line by line; it never modifies the original, never goes online, never calls a model, and never issues a compliance verdict.
 
-Last verified on DeepSeek Harness `dsh-v0.2.3-alpha.1` (2026-11-22).
+Last verified on DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
 
 [Install](#three-step-setup) · [Configuration](#configuration) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
