@@ -11,7 +11,7 @@
 
 Comprobador de DeepSeek Harness para operaciones de hotel y tienda y para atención al cliente: entregue un registro de reseñas y respuestas (cabecera del establecimiento más una fila por reseña) y reciba una lista de diferencias señalables línea por línea; no modifica el original, no se conecta a la red, no llama a un modelo y no emite un veredicto de cumplimiento.
 
-Última verificación: DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
+Última verificación: DeepSeek Harness `dsh-v0.3.0-alpha.1` (2026-12-12).
 
 [Instalación](#instalación-en-tres-pasos) · [Configuración](#configuración) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
