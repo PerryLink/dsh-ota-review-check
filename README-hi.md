@@ -47,9 +47,9 @@ dsh plugin --profile <name> add dsh-ota-review-check
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-ota-review-check/main/docs/assets/dsh-ota-review-check-flow-v5-light.svg" width="100%" alt="संरचना चित्र: सामग्री (JSON/YAML) और 7-नियम पैक एक ही रजिस्टर पंक्ति में आते हैं; केवल वे नौ कॉलम बनाए गए हैं जिन्हें कोई नियम पढ़ता है, और हर नियम उन खानों पर एक माप-रेखा है जिन्हें वह पढ़ता है (content|score, replyStatus→repliedAt, replier, checkIn≤repliedAt, checkIn≤replyDeadline), reviewNo की पंक्ति-पार विशिष्टता ऊर्ध्व कोष्ठक में है और OT-006 values खाली होने के कारण बिंदुयुक्त पथ से अलग होता है; निकास issues[] (पंक्ति/कॉलम स्थान) और skipped[] (प्रति नियम कारण) हैं">
 </picture>
 
-![dsh-ota-review-check का असली टर्मिनल रन](https://raw.githubusercontent.com/PerryLink/dsh-ota-review-check/main/docs/assets/dsh-ota-review-check-demo.gif)
+![dsh-ota-review-check का इलस्ट्रेटिव टर्मिनल-आउटपुट रेंडर](https://raw.githubusercontent.com/PerryLink/dsh-ota-review-check/main/docs/assets/dsh-ota-review-check-demo.gif)
 
-*इस रिपॉज़िटरी में दर्ज असली रन का एनिमेटेड रीप्ले।*
+*इलस्ट्रेटिव मॉकअप: इस रिपॉज़िटरी में असली कमांड आउटपुट से रेंडर किए गए एनिमेटेड फ़्रेम (स्क्रीनशॉट नहीं)।*
 
 ## तीन चरणों में शुरुआत
 

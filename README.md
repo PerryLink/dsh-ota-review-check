@@ -7,7 +7,7 @@
 
 # dsh-ota-review-check
 
-当前版本 `0.2.19`。
+当前版本 `0.2.20`。
 
 **逐行核对在线点评回复台账的闭环——哪一行、哪一栏、差什么。**
 
@@ -40,9 +40,9 @@ dsh plugin --profile <name> add dsh-ota-review-check
 
 ## 它是什么
 
-![dsh-ota-review-check 真实终端运行](https://raw.githubusercontent.com/PerryLink/dsh-ota-review-check/main/docs/assets/dsh-ota-review-check-demo.gif)
+![dsh-ota-review-check 终端输出示意渲染](https://raw.githubusercontent.com/PerryLink/dsh-ota-review-check/main/docs/assets/dsh-ota-review-check-demo.gif)
 
-*本仓库一次真实运行的动图回放。*
+*示意动图（Illustrative mockup）：由本仓库真实命令输出渲染的示意帧，不是真实截图。*
 
 `dsh-ota-review-check` 读取一份在线点评回复台账——门店表头加每条点评一行——核对这份台账自身的齐备与闭环：每条点评是否记录了内容或评分、已回复的点评是否记录了回复日期与回复人、回复是否早于点评、未回复的点评是否落在台账自己写明的回复期限之内、问题类型是否取自本机构自己的分类口径、点评编号是否唯一。
 

@@ -7,7 +7,7 @@
 
 # dsh-ota-review-check
 
-Current version `0.2.19`.
+Current version `0.2.20`.
 
 **Check an online review-and-reply register line by line — which row, which column, what is missing.**
 
@@ -101,9 +101,9 @@ The plugin registers one tool, `ota_review_check`: it reads a review-and-reply r
 
 ### Examples
 
-![dsh-ota-review-check: real terminal run](https://raw.githubusercontent.com/PerryLink/dsh-ota-review-check/main/docs/assets/dsh-ota-review-check-demo.gif)
+![dsh-ota-review-check: illustrative terminal-output render](https://raw.githubusercontent.com/PerryLink/dsh-ota-review-check/main/docs/assets/dsh-ota-review-check-demo.gif)
 
-*Animated replay of a real run recorded in this repository.*
+*Illustrative mockup: animated frames rendered from the real command output in this repository (not a screenshot).*
 
 These are the plugin's real output over its own `OT-001` test fixture, not an illustration.
 
