@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.2.21] - 2026-12-13
+
+### Changed
+
+- Docs: the five-language README hero is now a **real tool-result-card screenshot** instead of an illustrative banner — `docs/assets/dsh-ota-review-check-tool-card-2026-12-13.png`, captured with Playwright from the live DeepSeek Harness `dsh-v0.3.0-rc.1` Web UI rendering a fixture session whose tool result is this plugin's genuine `ota_review_check` output on `samples/quickstart/input/OT-001-unsafe.json` (1 warn: OT-001, row 1 has both content and score empty; 1 check not run — OT-006). `capture.json` and `screenshots.json` record the capture as `real: true` together with the session fixture, generation command, selectors, assertions and sha256. README version lines synced to 0.2.21 (the Spanish / Portuguese / Hindi READMEs gain their missing current-version line). Generated banner/flow/demo images stay in docs/assets. No code/API change.
+
 ## [0.2.20] - 2026-12-13
 
 ### Changed

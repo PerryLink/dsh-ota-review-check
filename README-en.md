@@ -1,13 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-ota-review-check/main/docs/assets/dsh-ota-review-check-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ota-review-check/main/docs/assets/dsh-ota-review-check-hero-en-light.webp" width="100%" alt="dsh-ota-review-check poster: the title and two value lines on the left; on the right, row 1 of the register drawn as seven columns — the blank score and review-text cells are ringed and become the single OT-001 warning, while OT-006 is drawn as a dashed skipped slip because the category vocabulary ships empty; the chips repeat the real run: warn 1, info 0, error 0, skipped 1">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-ota-review-check/main/docs/assets/dsh-ota-review-check-tool-card-2026-12-13.png" width="100%" alt="dsh-ota-review-check real tool-result card: the ota_review_check call expanded in the DeepSeek Harness Web UI, showing its input arguments and the tool's real output report">
+
+<sub>Real screenshot (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): the Web UI rendering of the <code>ota_review_check</code> tool result — the absolute path of the shipped OTA-review material JSON as input and the tool's genuine Markdown check report as output (OT-001 warn: [row 1 · field content] row 1 has both content and score empty; OT-006 is listed as not run with its reason). The session is a fixture built from the real tool output and loaded by the host, not a mockup.</sub>
 
 # dsh-ota-review-check
 
-Current version `0.2.20`.
+Current version `0.2.21`.
 
 **Check an online review-and-reply register line by line — which row, which column, what is missing.**
 
@@ -349,6 +348,8 @@ pnpm pack
 ```
 
 The plugin is **data-driven**: `src/model.ts` declares the table shape, the shared kit supplies the reader and the check engine, and the rule pack declares every check. `node ../scripts/sync-shared.mjs dsh-ota-review-check` copies the shared kit from `../_shared` into `src/shared/`; re-run it after every shared change.
+
+The README hero is now a **real tool-result-card screenshot**, `docs/assets/dsh-ota-review-check-tool-card-2026-12-13.png`: the tool's genuine output on the shipped `samples/quickstart` sample was turned by `make-session.mjs` into a host-validated v4 session fixture, rendered by the DSH v0.3.0-rc.1 Web UI in an isolated `DSH_HOME`, and captured with Playwright (2026-12-13; capture pipeline: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md)). The generated older hero, flow and demo images stay in `docs/assets/` for external links.
 
 The README images are generated programmatically by [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Python + Pillow) and are safe to re-run:
 

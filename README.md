@@ -1,13 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-ota-review-check/main/docs/assets/dsh-ota-review-check-hero-zh-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ota-review-check/main/docs/assets/dsh-ota-review-check-hero-zh-light.webp" width="100%" alt="dsh-ota-review-check 配图：左侧是标题与两行价值句；右侧把台账第 1 行画成七栏——总分与点评内容两格空白被圈出，落成 OT-001 · warn 一条发现，OT-006 因分类词表出厂为空画成 skipped 虚线便签；底部统计为 warn 1 · info 0 · error 0 · skipped 1">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-ota-review-check/main/docs/assets/dsh-ota-review-check-tool-card-2026-12-13.png" width="100%" alt="dsh-ota-review-check 真实工具结果卡片：DeepSeek Harness Web UI 中 ota_review_check 工具调用展开后的输入参数与真实输出报告">
+
+<sub>真实截图（2026-12-13，DSH <code>dsh-v0.3.0-rc.1</code>）：Web UI 对 <code>ota_review_check</code> 工具结果的真实渲染——输入是自带样例 OTA 点评材料 JSON 的绝对路径，输出是工具真实返回的 Markdown 核对报告（OT-001 warn：[第1行 · 字段 content] 第 1 行 content、score 都为空；OT-006 列入未执行并给出原因）。会话由真实工具输出构造成 fixture，再交给宿主读取与渲染，非示意图。</sub>
 
 # dsh-ota-review-check
 
-当前版本 `0.2.20`。
+当前版本 `0.2.21`。
 
 **逐行核对在线点评回复台账的闭环——哪一行、哪一栏、差什么。**
 
@@ -339,6 +338,8 @@ pnpm pack
 ```
 
 插件是**数据驱动**的：`src/model.ts` 声明表格形状，共享件提供读取器与核对引擎，规则库声明每一条检查。`node ../scripts/sync-shared.mjs dsh-ota-review-check` 把 `../_shared` 的共享件同步进 `src/shared/`；每次改动共享件后都要重跑。
+
+README 的 hero 已换成**真实工具结果截图** `docs/assets/dsh-ota-review-check-tool-card-2026-12-13.png`：工具在 `samples/quickstart` 自带样例上的真实输出经 `make-session.mjs` 构造成宿主校验通过的 v4 会话 fixture，再由隔离 `DSH_HOME` 中的 DSH v0.3.0-rc.1 Web UI 渲染并用 Playwright 截图（2026-12-13；采集管线见 [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md)）。程序生成的旧 hero、流程图与演示图保留在 `docs/assets/` 供外链使用。
 
 配图由 [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) 程序化生成（Python + Pillow），可重复执行：
 

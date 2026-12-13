@@ -1,11 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-ota-review-check/main/docs/assets/dsh-ota-review-check-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ota-review-check/main/docs/assets/dsh-ota-review-check-hero-en-light.webp" width="100%" alt="dsh-ota-review-check चित्र: बाईं ओर शीर्षक और दो मूल्य-पंक्तियाँ; दाईं ओर रजिस्टर की पहली पंक्ति सात कॉलमों में — खाली स्कोर और समीक्षा-पाठ वाले खाने चिह्नित हैं और एक OT-001 चेतावनी बनाते हैं, जबकि OT-006 श्रेणी-शब्दावली खाली होने के कारण बिंदुयुक्त skipped पर्ची के रूप में दिखता है; चिप्स वास्तविक परिणाम दोहराते हैं: warn 1, info 0, error 0, skipped 1">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-ota-review-check/main/docs/assets/dsh-ota-review-check-tool-card-2026-12-13.png" width="100%" alt="dsh-ota-review-check का वास्तविक टूल-परिणाम कार्ड: DeepSeek Harness Web UI में ota_review_check कॉल खुला हुआ, उसके इनपुट आर्ग्युमेंट और टूल की वास्तविक आउटपुट रिपोर्ट">
+
+<sub>वास्तविक स्क्रीनशॉट (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): <code>ota_review_check</code> टूल-परिणाम का Web UI रेंडर — इनपुट में शामिल OTA-समीक्षा सामग्री JSON का निरपेक्ष पाथ और आउटपुट में टूल की वास्तविक Markdown जाँच रिपोर्ट (OT-001 warn: [पंक्ति 1 · फ़ील्ड content] पंक्ति 1 में content और score दोनों खाली; OT-006 कारण सहित "नहीं चला" में)। सत्र वास्तविक टूल-आउटपुट से बनाए fixture से लोड हुआ, कोई mockup नहीं।</sub>
 
 # dsh-ota-review-check
+
+वर्तमान संस्करण `0.2.21`।
 
 **ऑनलाइन समीक्षा-उत्तर रजिस्टर के बंद-लूप की पंक्ति-दर-पंक्ति जाँच — कौन-सी पंक्ति, कौन-सा कॉलम, क्या छूटा।**
 
@@ -340,6 +341,8 @@ pnpm pack
 ```
 
 प्लगइन **डेटा-चालित** है: `src/model.ts` तालिका का आकार घोषित करता है, साझा किट पढ़ने वाला और जाँच इंजन देता है, और नियम-पैक हर जाँच घोषित करता है। `node ../scripts/sync-shared.mjs dsh-ota-review-check` साझा किट को `../_shared` से `src/shared/` में कॉपी करता है; हर साझा बदलाव के बाद इसे दोबारा चलाएँ।
+
+README का hero अब **वास्तविक टूल-परिणाम स्क्रीनशॉट** है, `docs/assets/dsh-ota-review-check-tool-card-2026-12-13.png`: शामिल `samples/quickstart` नमूने पर टूल का वास्तविक आउटपुट `make-session.mjs` से होस्ट द्वारा सत्यापित v4 सत्र fixture बनाया गया, अलग `DSH_HOME` में DSH v0.3.0-rc.1 Web UI ने उसे रेंडर किया और Playwright से स्क्रीनशॉट लिया गया (2026-12-13; कैप्चर पाइपलाइन: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md))। पुराने प्रोग्रामेटिक hero, फ़्लो डायग्राम और डेमो चित्र बाहरी लिंक के लिए `docs/assets/` में बने रहते हैं।
 
 README की छवियाँ [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Python + Pillow) से कार्यक्रमपूर्वक बनती हैं और सुरक्षित रूप से दोबारा चलाई जा सकती हैं:
 

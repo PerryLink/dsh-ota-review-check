@@ -1,11 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-ota-review-check/main/docs/assets/dsh-ota-review-check-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ota-review-check/main/docs/assets/dsh-ota-review-check-hero-en-light.webp" width="100%" alt="Imagem do dsh-ota-review-check: o título e duas linhas de valor à esquerda; à direita, a linha 1 do registo desenhada como sete colunas — as células vazias de pontuação e de texto da avaliação ficam marcadas e geram o único aviso OT-001, enquanto OT-006 aparece como uma nota skipped tracejada porque o vocabulário de categorias vem vazio; as etiquetas repetem a mockup ilustrativo (saída real renderizada): warn 1, info 0, error 0, skipped 1">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-ota-review-check/main/docs/assets/dsh-ota-review-check-tool-card-2026-12-13.png" width="100%" alt="Cartão real do resultado de dsh-ota-review-check: a chamada ota_review_check expandida na interface web do DeepSeek Harness, com os argumentos de entrada e o relatório de saída real">
+
+<sub>Captura real (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): renderização da interface web do resultado de <code>ota_review_check</code> — o caminho absoluto do JSON de material de avaliações OTA incluído como entrada e o relatório Markdown real da ferramenta como saída (OT-001 warn: [linha 1 · campo content] a linha 1 tem content e score vazios; OT-006 aparece como não executada com o respetivo motivo). A sessão é um fixture construído a partir da saída real da ferramenta e carregado pelo host, não um mockup.</sub>
 
 # dsh-ota-review-check
+
+Versão atual `0.2.21`.
 
 **Verifique linha a linha o fecho do registo de avaliações e respostas em linha — que linha, que coluna, o que falta.**
 
@@ -340,6 +341,8 @@ pnpm pack
 ```
 
 O plugin é **orientado por dados**: `src/model.ts` declara a forma da tabela, o kit partilhado fornece o leitor e o motor de verificação, e o pacote de regras declara cada verificação. `node ../scripts/sync-shared.mjs dsh-ota-review-check` copia o kit partilhado de `../_shared` para `src/shared/`; execute-o de novo após cada alteração partilhada.
+
+O hero do README é agora uma **captura real do cartão de resultado da ferramenta**, `docs/assets/dsh-ota-review-check-tool-card-2026-12-13.png`: a saída real da ferramenta sobre a amostra incluída em `samples/quickstart` foi transformada por `make-session.mjs` numa sessão fixture v4 validada pelo host, renderizada pela interface web do DSH v0.3.0-rc.1 num `DSH_HOME` isolado e capturada com Playwright (2026-12-13; pipeline de captura: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md)). Os banners hero antigos gerados, o diagrama de fluxo e as imagens de demonstração permanecem em `docs/assets/` para ligações externas.
 
 As imagens do README são geradas por [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Python + Pillow) e podem ser executadas de novo sem risco:
 

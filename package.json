@@ -1,6 +1,6 @@
 {
   "name": "dsh-ota-review-check",
-  "version": "0.2.20",
+  "version": "0.2.21",
   "description": "在线点评回复台账核对（按回复时限、问题分类与整改状态核对台账闭环，仅提示差异，不作出定性结论）",
   "type": "module",
   "main": "lib/index.mjs",
@@ -27,6 +27,7 @@
     "CHANGELOG.md",
     "SECURITY.md",
     "docs/assets/quickstart.png",
+    "docs/assets/dsh-ota-review-check-tool-card-2026-12-13.png",
     "samples",
     "TROUBLESHOOTING.md"
   ],
