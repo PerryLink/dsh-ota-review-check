@@ -26,7 +26,7 @@ jobs:
           node-version: 22
           cache: pnpm
       - run: pnpm install --frozen-lockfile
-      # The family-standard gates. check:readmes also holds README.en.md to the
+      # The family-standard gates. check:readmes also holds README-en.md to the
       # Chinese README's section count, install command and configuration keys.
       - name: Check
         run: pnpm run check
