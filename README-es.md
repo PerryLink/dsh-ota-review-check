@@ -6,7 +6,7 @@
 
 # dsh-ota-review-check
 
-Versión actual `0.2.21`.
+Versión actual `0.2.22`.
 
 **Verifique línea por línea el cierre del registro de reseñas y respuestas en línea: qué fila, qué columna, qué falta.**
 
