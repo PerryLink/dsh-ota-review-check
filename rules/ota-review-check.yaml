@@ -146,8 +146,10 @@ rules:
       source: https://www.gov.cn/
     params:
         check:
-          kind: presence
-          field: replier
+          kind: conditionalPresence
+          conditionField: replyStatus
+          conditionValues: ["是","Y","yes","true","已回复","√"]
+          requiredFields: ["replier"]
           fix: 补填回复人；本条只核对是否记录，不判断回复是否恰当
     note: >-
       ⚠️ **`kind` 已于 2026-10-07 由 `derived-from-principle` 更正为 `institutional-configuration`**，
@@ -156,7 +158,7 @@ rules:
       "回复人决定责任落点"是**本机构的责任管理需要**，不是所引条文的推论。
       回复人决定了责任落点：出现不当回复时，要能追到具体处理人。
       本次未取得明文条号，故 severity 封顶 info。
-      本条只核对回复人栏是否填写，**不判断该回复是否恰当、是否符合平台规则**。
+      本条只在 replyStatus 表示已回复时核对回复人栏是否填写，**不判断该回复是否恰当、是否符合平台规则**。
 
   - id: OT-006
     title: 问题类型应使用本机构口径的取值
