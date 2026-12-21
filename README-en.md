@@ -6,7 +6,7 @@
 
 # dsh-ota-review-check
 
-Current version `0.2.24`.
+Current version `0.2.25`.
 
 **Check an online review-and-reply register line by line — which row, which column, what is missing.**
 
