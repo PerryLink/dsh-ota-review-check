@@ -1,6 +1,6 @@
 {
   "name": "dsh-ota-review-check",
-  "version": "0.2.25",
+  "version": "0.2.26",
   "description": "面向酒店与门店运营、客服的 DeepSeek Harness 纯本地核查插件：按版本化规则库核对在线点评回复台账的内容/评分齐备性、回复日期与回复人、回复期限、问题分类口径及点评编号唯一性，输出逐行复核差异清单。",
   "type": "module",
   "main": "lib/index.mjs",
