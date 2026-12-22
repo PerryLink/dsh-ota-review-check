@@ -1,7 +1,7 @@
 {
   "name": "dsh-ota-review-check",
   "version": "0.2.25",
-  "description": "在线点评回复台账核对（按回复时限、问题分类与整改状态核对台账闭环，仅提示差异，不作出定性结论）",
+  "description": "面向酒店与门店运营、客服的 DeepSeek Harness 纯本地核查插件：按版本化规则库核对在线点评回复台账的内容/评分齐备性、回复日期与回复人、回复期限、问题分类口径及点评编号唯一性，输出逐行复核差异清单。",
   "type": "module",
   "main": "lib/index.mjs",
   "types": "lib/index.d.mts",
@@ -26,6 +26,7 @@
     "rules",
     "CHANGELOG.md",
     "SECURITY.md",
+    "docs/*.md",
     "docs/assets/quickstart.png",
     "docs/assets/dsh-ota-review-check-tool-card-2026-12-13.png",
     "samples",
@@ -67,11 +68,13 @@
   },
   "keywords": [
     "deepseek-harness",
-    "dsh",
     "dsh-plugin",
-    "cordis",
-    "ota",
-    "review"
+    "ota-review",
+    "hospitality-ops",
+    "customer-service",
+    "sla-audit",
+    "checker",
+    "offline"
   ],
   "author": {
     "name": "PerryLink"
